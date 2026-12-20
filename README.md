@@ -1,6 +1,6 @@
 # lumendesk-site
 
-Landing page for LumenDesk, a Windows desktop controller for Philips Hue lights (independent; not affiliated with Signify or Philips Hue).
+Landing page for LumenDesk, a desktop controller for Windows and Mac for Philips Hue lights (independent; not affiliated with Signify or Philips Hue).
 
 - index.html: single static page (inline CSS, no JS, no build step)
 - assets/: demo-data screenshots, icons, Microsoft badge and og-image.jpg

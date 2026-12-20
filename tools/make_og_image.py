@@ -41,7 +41,7 @@ h1 em{{font-style:normal;color:{ACCENT}}}
 <div class="left">
  <div class="brand"><img src="{uri(A/'icon-512.png')}"><span>LumenDesk</span></div>
  <h1>Your lights, <em>one&nbsp;window</em></h1>
- <div class="sub">Works with Philips Hue. For Windows.</div>
+ <div class="sub">Works with Philips Hue. For Windows and Mac.</div>
  <div class="fine">Not affiliated with Signify or Philips Hue.</div>
 </div>
 <div class="win"><img src="{uri(A/'desktop-home.webp','JPEG')}"></div>
